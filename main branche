@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clean Green</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f5f5f5;
+  color: #333;
+}
+header {
+  background: #1f7a63;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+section {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+h2 {
+  color: #1f7a63;
+}
+.card {
+  background: white;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+button {
+  background: #1f7a63;
+  color: white;
+  border: none;
+  padding: 15px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Clean Green</h1>
+  <p>Reinigung & Service rund ums Haus und Fahrzeug</p>
+</header>
+
+<section>
+  <h2>Über uns</h2>
+  <p>
+    Clean Green steht für zuverlässige Dienstleistungen rund um Reinigung und Unterstützung im Alltag.
+    Wir arbeiten gründlich, flexibel und mit dem Anspruch, sichtbare Ergebnisse zu liefern.
+  </p>
+</section>
+
+<section>
+  <h2>Unsere Leistungen</h2>
+
+  <div class="card">
+    <h3>🚗 Fahrzeugaufbereitung</h3>
+    <p>Innen- und Außenreinigung, Politur, Kofferraumreinigung und dezente Duftbehandlung.</p>
+    <strong>ab 150 €</strong>
+  </div>
+
+  <div class="card">
+    <h3>🏡 Umzugsservice</h3>
+    <p>Umzugshelfer, Transport sowie Auf- und Abbau von Möbeln.</p>
+  </div>
+
+  <div class="card">
+    <h3>🌿 Gartenarbeiten</h3>
+    <p>Rasenmähen, Unkraut entfernen und allgemeine Gartenpflege.</p>
+  </div>
+
+  <div class="card">
+    <h3>🪟 Fensterreinigung</h3>
+    <p>Streifenfreie Reinigung von Fenstern, Rahmen und Fensterbänken.</p>
+  </div>
+
+</section>
+
+<section>
+  <h2>Rundum-sorglos-Paket</h2>
+  <div class="card">
+    <p>
+      Außenreinigung inklusive Politur, gründliche Innenreinigung,
+      Kofferraumreinigung sowie dezente Duftveredelung.
+    </p>
+    <strong>ab 150 € (je nach Zustand)</strong>
+  </div>
+</section>
+
+<section>
+  <h2>Warum Clean Green?</h2>
+  <ul>
+    <li>✔ Zuverlässig & pünktlich</li>
+    <li>✔ Gründliche Handarbeit</li>
+    <li>✔ Faire Preise</li>
+    <li>✔ Flexible Termine</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Kontakt</h2>
+  <p>📞 Telefon: DEINE NUMMER</p>
+  <p>📧 E-Mail: clean.green356@gmail.com</p>
+  <p>📍 Einsatzgebiet: Heidekreis & Umgebung</p>
+  <br>
+  <button>Jetzt anfragen</button>
+</section>
+
+<footer>
+  <p>© 2026 Clean Green</p>
+</footer>
+
+</body>
+</html>
